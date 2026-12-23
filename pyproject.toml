@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "agentic-cancer-therapeutics"
+version = "0.1.0"
+description = "Oncology target prioritisation and combination-therapy analysis on simulated data"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "Naresh Vallakati", email = "nareshbhargava98@gmail.com" }]
+keywords = ["oncology", "synthetic-lethality", "drug-synergy", "pharmacology"]
+classifiers = [
+  "Programming Language :: Python :: 3.11",
+  "License :: OSI Approved :: MIT License",
+  "Intended Audience :: Science/Research",
+]
+dependencies = ["numpy>=1.26", "scipy>=1.11"]
+
+[project.optional-dependencies]
+plots = ["matplotlib>=3.8"]
+tables = ["pandas>=2.0"]
+dev = ["pytest>=8.0"]
+
+[project.scripts]
+act-report = "agentic_cancer_therapeutics.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
