@@ -1,0 +1,9 @@
+{
+  "schema_version": 1,
+  "name": "Oncology evidence review agent",
+  "project": "agentic-cancer-therapeutics",
+  "mode": "deterministic_local",
+  "input": "examples/evidence_case.json",
+  "skill": "skills/evidence-handoff-review.md",
+  "requires_human_review": true
+}

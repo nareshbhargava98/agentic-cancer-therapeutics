@@ -1,0 +1,12 @@
+{
+  "project": "agentic-cancer-therapeutics",
+  "findings": [
+    {
+      "record_id": "SYN-02",
+      "missing_fields": [
+        "comparison_context"
+      ]
+    }
+  ],
+  "status": "Human review required"
+}

@@ -1,4 +1,22 @@
-# agentic-cancer-therapeutics
+# Oncology | Who was still under observation?
+
+Count records with event = 0 in the simulated cohort.
+
+[![Cohort records: 180 · Censored records: 18](media/review.gif)](media/showcase.mp4)
+
+**18 ÷ 180 × 100 = 10%** · Cohort records: 180 · Censored records: 18
+
+Censored observations still contribute follow-up time. Counting them as observed events would change the question. Censoring does not mean a participant remained event-free after follow-up.
+
+[See the calculation](SHOWCASE.md) · [Source figures](examples/report-input.json) · [Result](examples/report-result.json) · [HD video](media/showcase.mp4) · [Still image](media/showcase-poster.png)
+
+Run `python -m agents.report` locally or [check an answer from Claude or ChatGPT](SHOWCASE.md#check-a-claude-or-chatgpt-answer).
+[Agents](AGENTS.md) · [Skill library](SKILLS.md) · [Report skill](skills/check-report/SKILL.md)
+
+Synthetic project example or software check. The 3D artwork is illustrative. Research and education only.
+
+## Original toolkit: agentic-cancer-therapeutics
+<!-- review-end -->
 
 [![Python 3.11+](https://img.shields.io/badge/python-3.11%2B-blue.svg)](https://www.python.org/)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
@@ -277,3 +295,9 @@ Email: nareshbhargava98@gmail.com
 ## License
 
 MIT — see [LICENSE](LICENSE). Copyright (c) 2026 Naresh Vallakati.
+
+
+<!-- agent-showcase -->
+## Synthetic agent showcase
+
+See [SHOWCASE.md](SHOWCASE.md) for the source-linked report, animated walkthrough, and [SKILLS.md](SKILLS.md) index. The example is synthetic and not validated for clinical or regulatory use.

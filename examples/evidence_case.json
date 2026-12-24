@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "synthetic": true,
+  "project": "agentic-cancer-therapeutics",
+  "question": "Review the documentation attached to a simulated oncology analysis.",
+  "required_fields": [
+    "source",
+    "review_note",
+    "comparison_context"
+  ],
+  "records": [
+    {
+      "id": "SYN-01",
+      "metadata": {
+        "source": "Fabricated training record",
+        "review_note": "Illustrative example",
+        "comparison_context": "Documented in the example"
+      }
+    },
+    {
+      "id": "SYN-02",
+      "metadata": {
+        "source": "Fabricated training record",
+        "review_note": "Illustrative example",
+        "comparison_context": null
+      }
+    }
+  ]
+}

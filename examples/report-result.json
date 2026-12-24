@@ -1,0 +1,10 @@
+{
+  "project": "agentic-cancer-therapeutics",
+  "sources": [
+    "data/cohort.csv"
+  ],
+  "status": "Human review required",
+  "count": 18,
+  "denominator": 180,
+  "percent": 10.0
+}

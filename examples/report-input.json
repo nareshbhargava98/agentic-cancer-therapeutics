@@ -1,0 +1,16 @@
+{
+  "project": "agentic-cancer-therapeutics",
+  "domain": "Oncology",
+  "title": "Who was still under observation?",
+  "baseline": "Cohort records",
+  "observed": "Censored records",
+  "total": 180,
+  "value": 18,
+  "method": "Count records with event = 0 in the simulated cohort.",
+  "interpretation": "Censored observations still contribute follow-up time. Counting them as observed events would change the question.",
+  "limitation": "Censoring does not mean a participant remained event-free after follow-up.",
+  "sources": [
+    "data/cohort.csv"
+  ],
+  "dataset": "Synthetic project data or software checks"
+}

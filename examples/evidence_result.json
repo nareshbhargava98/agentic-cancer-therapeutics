@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "project": "agentic-cancer-therapeutics",
+  "agent": "Oncology evidence review agent",
+  "question": "Review the documentation attached to a simulated oncology analysis.",
+  "dataset": "Bundled synthetic example",
+  "records_reviewed": 2,
+  "records_with_missing_metadata": 1,
+  "findings": [
+    {
+      "record_id": "SYN-02",
+      "missing_fields": [
+        "comparison_context"
+      ]
+    }
+  ],
+  "status": "Human review required",
+  "disclaimer": "Metadata completeness only; not scientific, clinical, or regulatory evidence."
+}

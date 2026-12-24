@@ -94,3 +94,15 @@ Every analysis response must contain, in order:
 
 Code changes must additionally report the exact test command run and its
 outcome.
+
+<!-- review-case -->
+## Synthetic review pair
+
+The [record reviewer](agents/showcase_agent.py) identifies missing fields. The [handoff checker](agents/handoff.py) rejects changed IDs, findings or review status. Follow the [case skill](skills/review-comparison-context/SKILL.md) from the project root. Neither agent needs credentials or a network connection.
+
+<!-- report-review -->
+## Report review
+
+[Who was still under observation?](SHOWCASE.md) · [Skill](skills/check-report/SKILL.md) · [Offline reviewer](agents/report.py)
+
+Censoring does not mean a participant remained event-free after follow-up.
